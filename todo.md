@@ -1,31 +1,46 @@
-# Homepage Redesign - 6-Block Scroll Psychology Layout
+# Services Dropdown & Dedicated Pages
 
 ## Overview
-Restructure index.html into a narrative flow: Block 0 (Hero) + Blocks 1–6 from flow_homepage.txt and PDF. Remove all old sections between hero and footer. Block 5 pillar cards link to services.html sections.
+Split the 4 service pillars into their own dedicated pages. Redesign services.html as an overview landing page with 4 teaser cards (each linking to a dedicated page). Add a hover dropdown to the "Services" nav item across all pages.
 
-## Page Structure
+## File Plan
 
-- **Block 0 — Hero** (ice-blue bg): Keep layout (headline left, ripple image right). Update body text to match image: bold "Most infrastructure projects do not fail because of ambition. They fail because execution drifts." + supporting paragraph. CTA: "Discuss Your Project"
-- **Block 1 — Authority Anchor** (white bg): Centered bold statement about 25+ years. Short supporting line. No image.
-- **Block 2 — Where Execution Risk Escalates** (ice-blue bg): Heading + intro + 4 numbered items as cards + closing lines.
-- **Block 3 — What Rivium Brings** (white bg): Bridge text introducing four pillars. Short.
-- **Block 4 — What Rivium Brings detail** (white bg): Continue from Block 3 - the paragraph about lifecycle and risk.
-- **Block 5 — Four Pillars** (ice-blue bg): 2x2 grid cards from PDF content (Market Entry, Business Development, Technical Due Diligence, PMO). Each card: title, tagline, bullet points, outcome. Links to services.html#pillar-N.
-- **Block 6 — Why Rivium** (white bg): 5 credential bullets + closing statement from flow_homepage.txt.
-- **Final CTA** (blue-sea bg): "Discuss Your Project" + Book Intro Call
-- **Footer**: unchanged
+### New files (4 dedicated service pages)
+- `service-market-entry.html`
+- `service-business-development.html`
+- `service-technical-due-diligence.html`
+- `service-pmo-integration.html`
 
-## Sections Removed
-- About intro (rocky landscape image)
-- Old 5 service cards
-- "Not sure where to start?" CTA
-- Proof points (Sector-Specialized/Client-Centric/Outcome-Focused)
-- Trusted partner network
-- Conflict-Free Policy & Collaboration card
-- Founder section (lives on About page)
+### Modified files
+- `services.html` — redesigned as overview landing with 4 teaser cards
+- `styles.css` — add nav dropdown hover styles
+- `index.html` — update nav with dropdown
+- `about.html` — update nav with dropdown
+- `projects.html` — update nav with dropdown
+- `contact.html` — update nav with dropdown
 
 ## Tasks
-- [ ] 1. Update hero (Block 0) text to match image content
-- [ ] 2. Add anchor IDs to services.html pillar sections
-- [ ] 3. Replace all content between hero and footer with Blocks 1–6 + final CTA
-- [ ] 4. Verify structure and review
+
+- [x] 1. Add dropdown CSS to styles.css (hover show/hide, positioning, transitions)
+- [x] 2. Create shared nav snippet mentally (dropdown under "Services" with 4 links) — apply to services.html first
+- [x] 3. Redesign services.html as overview landing page with 4 teaser cards linking to dedicated pages
+- [x] 4. Create service-market-entry.html with full pillar content
+- [x] 5. Create service-business-development.html with full pillar content
+- [x] 6. Create service-technical-due-diligence.html with full pillar content
+- [x] 7. Create service-pmo-integration.html with full pillar content
+- [x] 8. Update nav in index.html, about.html, projects.html, contact.html with dropdown
+- [x] 9. Review all pages and verify links
+
+## Review
+- Added `.services-nav-wrapper` CSS to styles.css: pure CSS hover dropdown with opacity/visibility transition and chevron rotation
+- `services.html` redesigned as overview landing: hero → 2×2 card grid (Pillar 01–04) with teasers and "Explore →" links → conflict-free policy → CTA → footer
+- Created 4 dedicated service pages, each with: "← All Services" back link, pillar number label, full two-column challenge/Rivium does layout, outcome bar, conflict-free policy, tailored CTA
+- Nav dropdown added to all 7 pages (index, about, projects, contact, services, + 4 new service pages)
+- Mobile menu unchanged — top-level "Services" link only
+
+## Notes
+- "Services" nav link remains clickable → goes to services.html overview
+- Hover on "Services" reveals dropdown with 4 service names
+- Mobile menu: top-level "Services" link only (no sub-items)
+- Each dedicated page: pillar content + conflict-free policy + CTA + footer
+- Teaser cards on overview: title, tagline, 2-3 bullet teasers, "Learn More" link
