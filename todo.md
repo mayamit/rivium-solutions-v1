@@ -1,3 +1,25 @@
+# English Only — Remove Language Options
+
+## Plan
+- [x] Remove Google Translate script + hidden element from all 9 HTML pages
+- [x] Remove desktop language dropdown + mobile language buttons from all 9 pages
+- [x] Remove tagline translations (data-no/nl/de) on index.html
+- [x] Delete French bio block on about.html
+- [x] Remove language/translate code from script.js (keep mobile menu etc.)
+- [x] Remove language selector + Google Translate CSS from styles.css
+- [x] Verify no leftover references; check pages render
+
+## Review
+- Site is now English only. Removed from all 9 pages: Google Translate script, hidden translate element, desktop language dropdown (globe / EN), mobile EN/NO/DE/NL/FR buttons.
+- index.html: removed the tagline's NO/NL/DE translations.
+- about.html: deleted the hidden French bio; English bio is now a plain block.
+- script.js: removed the Google bar-hiding code and language switching (~245 lines). Mobile menu and other behaviour unchanged.
+- styles.css: removed language selector + Google Translate CSS (~160 lines).
+- Checks: no leftover language references, script.js parses, div tags balanced on every page, header screenshot looks correct.
+- Net: ~880 lines removed, no English content changed. Not committed or pushed yet.
+
+---
+
 # Services Dropdown & Dedicated Pages
 
 ## Overview
