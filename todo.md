@@ -43,6 +43,7 @@ Removed: Hero ("Guided by clarity…" + ripples image), "Where Execution Risk Es
 - Checks done: script.js syntax OK; div/section/link tags balanced.
 - Pushed to mayamit repo only (origin). First live view showed all 6 slides on top of each other: browsers kept the old cached styles.css/script.js. Fixed by adding ?v=2 to both links in index.html.
 - Live check after fix: one slide at a time, advances every 3s, 6 dots, hover reveals outcome, profile card OK, phone width OK with no sideways scroll, all 6 "Read more" targets exist and case-3 lands with its heading below the menu.
+- Follow-up: moved "25+ years" below Tejal's profile; swapped backgrounds (profile white with light-blue card, 25+ light blue) to keep sections alternating.
 
 ---
 
