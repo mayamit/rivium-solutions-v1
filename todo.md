@@ -45,6 +45,7 @@ Removed: Hero ("Guided by clarity…" + ripples image), "Where Execution Risk Es
 - Live check after fix: one slide at a time, advances every 3s, 6 dots, hover reveals outcome, profile card OK, phone width OK with no sideways scroll, all 6 "Read more" targets exist and case-3 lands with its heading below the menu.
 - Follow-up: moved "25+ years" below Tejal's profile; swapped backgrounds (profile white with light-blue card, 25+ light blue) to keep sections alternating.
 - Follow-up: removed "25+ years" (repeated the profile). "What Rivium Brings" now light blue with no bottom padding so it flows into the pillars.
+- Follow-up: "Few advisory firms…" now reads "Few advisory firms in water and environmental technology operate consistently…".
 
 ---
 
