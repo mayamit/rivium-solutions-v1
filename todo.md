@@ -25,7 +25,7 @@ Removed: Hero ("Guided by clarity…" + ripples image), "Where Execution Risk Es
 - [x] index.html: replace Why Rivium with: the two closing lines ("Few advisory firms…" / "Rivium operates where projects succeed or fail — in execution."), then Tejal's photo, name, "Founder & Principal", the first two sentences of the About bio, and "Read Tejal's full profile →" (about.html)
 - [x] index.html: move "What Rivium Brings" + "Four Integrated Service Pillars" below the profile
 - [x] styles.css: add `scroll-margin-top` to the case sections so "Read more" doesn't land with the heading hidden under the fixed header
-- [ ] Check in browser (pending: local server and file:// were blocked in this session): desktop + mobile, carousel timing, every "Read more" link
+- [x] Check in browser (live site): desktop + mobile, carousel timing, every "Read more" link
 
 ## Open points (defaults above, tell me if you want otherwise)
 - Why Rivium checklist: removed (overlaps with "25+ years" and Tejal's profile)
@@ -40,8 +40,9 @@ Removed: Hero ("Guided by clarity…" + ripples image), "Where Execution Risk Es
 - Why Rivium: 5-tick checklist removed; the two closing lines kept above a white profile card (photo, name, title, first two About sentences, "Read Tejal's full profile" → about.html).
 - script.js: ~40 lines for the carousel (3s timer, loop, clickable dots, pause on hover or keyboard focus).
 - styles.css: carousel fade, dots, hover outcome, and scroll-margin on case sections so "Read more" lands below the fixed header (also helps the Selected Work page's own card links).
-- Checks done: script.js syntax OK; div/section/link tags balanced. Browser check still to do.
-- Not committed.
+- Checks done: script.js syntax OK; div/section/link tags balanced.
+- Pushed to mayamit repo only (origin). First live view showed all 6 slides on top of each other: browsers kept the old cached styles.css/script.js. Fixed by adding ?v=2 to both links in index.html.
+- Live check after fix: one slide at a time, advances every 3s, 6 dots, hover reveals outcome, profile card OK, phone width OK with no sideways scroll, all 6 "Read more" targets exist and case-3 lands with its heading below the menu.
 
 ---
 
