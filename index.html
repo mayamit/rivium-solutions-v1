@@ -80,32 +80,161 @@
     </nav>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section pt-28 pb-12 md:pt-36 md:pb-20">
+  <!-- Case Study Carousel (replaces hero) -->
+  <section class="pt-28 pb-12 md:pt-36 md:pb-16 bg-ice-blue">
     <div class="container mx-auto px-4 md:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
-        <!-- Left: Text Content -->
-        <div class="order-2 md:order-1">
-          <h1 class="hero-headline text-3xl md:text-4xl lg:text-5xl mb-6">
-            Guided by clarity.<br>Grounded in the field.
-          </h1>
-          <p class="text-lg md:text-xl font-bold mb-4 leading-snug" style="color: var(--forest-green);">
-            Most infrastructure and technology projects do not fail because of ambition — they fail because execution drifts.
-          </p>
-          <p class="text-base md:text-lg mb-8 leading-relaxed text-gray-600">
-            In regulated water, energy and environmental markets, unclear scope, fragmented interfaces and premature scaling quietly erode margins and consume senior leadership capacity.
-          </p>
-          <a href="contact.html" class="btn-primary text-center px-6 py-3">Discuss Your Project</a>
-        </div>
+      <div class="max-w-6xl mx-auto">
+        <div id="case-carousel" class="grid">
+          <!-- Case 6 -->
+          <a href="projects.html#case-6" class="case-slide is-active group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Featured Case</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Avoiding &euro;40&ndash;45M CAPEX through early-stage technical and commercial validation
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Technical Due Diligence</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Revealed that the proposed solution was not economically or operationally viable, avoiding &euro;40&ndash;45M high-risk capital commitment.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
 
-        <!-- Right: Hero Image -->
-        <div class="order-1 md:order-2">
-          <img
-            src="Free to use images/ripples.jpg"
-            alt="Water ripple from droplet - focus and impact"
-            class="hero-image w-full h-72 md:h-96 lg:h-[28rem] rounded-lg shadow-lg"
-          >
+          <!-- Case 1 -->
+          <a href="projects.html#case-1" class="case-slide group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Selected Work</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Moving a technology from pilot to full-scale reference
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Technical Due Diligence</span>
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">PMO Support &amp; Integration</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Full-scale reference plant delivered within 8 months.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Case 2 -->
+          <a href="projects.html#case-2" class="case-slide group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Selected Work</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Structuring a European market entry before resources are committed
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Market Entry</span>
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Business Development</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Clear entry pathway with focused targets, revenue streams and reduced commercial risk in early-stage expansion.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Case 3 -->
+          <a href="projects.html#case-3" class="case-slide group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Selected Work</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Clarifying delivery and cost structure before scale
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Business Development</span>
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Technical Due Diligence</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Identified opportunities to reduce hidden costs and supply-chain friction ahead of scaling, with potential cost improvements of approximately 25%.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Case 4 -->
+          <a href="projects.html#case-4" class="case-slide group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Selected Work</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Holding &euro;10&ndash;35M projects on track from award to delivery
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Business Development</span>
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">PMO Support &amp; Integration</span>
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Technical Due Diligence</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Projects secured and delivered on schedule with stable design quality, maintaining control across both commercial and execution phases.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Case 5 -->
+          <a href="projects.html#case-5" class="case-slide group relative block overflow-hidden rounded-2xl col-start-1 row-start-1" style="min-height: 340px;">
+            <img src="Free%20to%20use%20images/ripples.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-blue-sea/80"></div>
+            <div class="relative z-10 h-full p-8 md:p-14 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-blue block mb-4">Selected Work</span>
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-5 max-w-2xl leading-snug" style="text-wrap: balance;">
+                  Preventing design failures on &euro;10&ndash;600M treatment assets
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                <span class="text-white text-xs font-medium px-3 py-1 rounded-full border border-white/40 bg-white/10">Technical Due Diligence</span>
+                </div>
+                <p class="case-outcome text-ice-blue mt-5 max-w-2xl leading-relaxed"><span class="font-semibold text-white">Outcome:</span> Improved design robustness and operational reliability before commissioning.</p>
+              </div>
+              <div class="mt-8">
+                <span class="text-white font-semibold text-sm inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                  Read more
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
         </div>
+        <div id="case-dots" class="flex justify-center gap-2 mt-5"></div>
       </div>
     </div>
   </section>
@@ -127,35 +256,34 @@
     </div>
   </section>
 
-  <!-- Block 2 — Where Execution Risk Escalates -->
+  <!-- Block 6 — Why Rivium + Founder -->
   <section class="py-16 md:py-24 bg-ice-blue">
     <div class="container mx-auto px-4 md:px-8">
       <div class="max-w-5xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center">Where Execution Risk Escalates</h2>
-        <p class="text-lg text-gray-600 mb-10 text-center max-w-3xl mx-auto">
-          Every serious infrastructure or technology initiative moves through predictable pressure points:
-        </p>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-          <div class="bg-white rounded-2xl p-6 border border-gray-200 text-center">
-            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-sea text-white font-bold text-lg mb-3">1</span>
-            <p class="font-semibold" style="color: var(--forest-green);">Entering a new market</p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 border border-gray-200 text-center">
-            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-sea text-white font-bold text-lg mb-3">2</span>
-            <p class="font-semibold" style="color: var(--forest-green);">Converting opportunity into contract</p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 border border-gray-200 text-center">
-            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-sea text-white font-bold text-lg mb-3">3</span>
-            <p class="font-semibold" style="color: var(--forest-green);">Securing capital for scale</p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 border border-gray-200 text-center">
-            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-sea text-white font-bold text-lg mb-3">4</span>
-            <p class="font-semibold" style="color: var(--forest-green);">Delivering under board, investor or public scrutiny</p>
-          </div>
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <p class="text-lg text-gray-600 leading-relaxed mb-4">
+            Few advisory firms operate consistently across market entry, commercial structuring, technical scrutiny and project integration with this level of execution depth.
+          </p>
+          <p class="text-xl font-bold" style="color: var(--forest-green);">
+            Rivium operates where projects succeed or fail &mdash; in execution.
+          </p>
         </div>
-        <div class="text-center">
-          <p class="text-lg font-medium" style="color: var(--forest-green);">Risk compounds at each step. Alignment rarely keeps pace.</p>
-          <p class="text-lg text-gray-600 mt-2">Rivium operates across all four &mdash; grounded in execution responsibility.</p>
+        <div class="bg-white rounded-2xl p-8 md:p-10 border border-gray-200 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 items-center">
+          <img src="Tejal.jpeg" alt="Tejal Gholkar - Founder of Rivium Solutions" class="aspect-square object-cover rounded-2xl w-full max-w-xs mx-auto">
+          <div class="md:col-span-2">
+            <h3 class="text-2xl font-bold mb-1">Tejal Gholkar</h3>
+            <p class="text-gray-500 mb-5">Founder &amp; Principal</p>
+            <p class="text-gray-600 leading-relaxed mb-4">
+              Tejal Gholkar is the founder of Rivium Solutions, a boutique advisory firm serving the water and environmental technology ecosystem.
+            </p>
+            <p class="text-gray-600 leading-relaxed mb-6">
+              With <strong>25 years of international experience</strong> spanning technical leadership, business development, and project execution, Tejal has held senior roles including <strong>Chief Technology Officer</strong> for water technology innovators.
+            </p>
+            <a href="about.html" class="text-blue-sea font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">
+              Read Tejal&rsquo;s full profile
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -291,45 +419,6 @@
         <div class="text-center mt-10">
           <p class="text-lg text-gray-600 mb-6">Each pillar addresses a specific failure pattern in capital-intensive technical environments.</p>
           <a href="services.html" class="btn-primary px-6 py-3">Explore Our Services</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Block 6 — Why Rivium -->
-  <section class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 md:px-8">
-      <div class="max-w-4xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center">Why Rivium</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 mb-10">
-          <div class="flex items-start gap-3">
-            <span class="text-blue-sea mt-1 flex-shrink-0">&#10003;</span>
-            <p class="text-gray-700">25+ years in water, wastewater and environmental infrastructure</p>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="text-blue-sea mt-1 flex-shrink-0">&#10003;</span>
-            <p class="text-gray-700">Project and design management responsibility on complex multi-disciplinary delivery</p>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="text-blue-sea mt-1 flex-shrink-0">&#10003;</span>
-            <p class="text-gray-700">CTO-level experience inside scaling technology ventures</p>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="text-blue-sea mt-1 flex-shrink-0">&#10003;</span>
-            <p class="text-gray-700">International execution across Europe, the Middle East, Asia and the Americas</p>
-          </div>
-          <div class="flex items-start gap-3 md:col-span-2">
-            <span class="text-blue-sea mt-1 flex-shrink-0">&#10003;</span>
-            <p class="text-gray-700">Direct engagement with utilities, regulators, industrial operators and investors</p>
-          </div>
-        </div>
-        <div class="text-center">
-          <p class="text-lg text-gray-600 leading-relaxed mb-4">
-            Few advisory firms operate consistently across market entry, commercial structuring, technical scrutiny and project integration with this level of execution depth.
-          </p>
-          <p class="text-xl font-bold" style="color: var(--forest-green);">
-            Rivium operates where projects succeed or fail &mdash; in execution.
-          </p>
         </div>
       </div>
     </div>

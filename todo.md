@@ -1,3 +1,50 @@
+# Homepage Restructure — Liene's Feedback
+
+Backup taken first: `backups/2026-11-29-homepage/` (index.html, styles.css, script.js, projects.html, todo.md)
+
+## New homepage order
+1. Case study carousel (replaces the hero)
+2. "25+ years delivering…" (unchanged)
+3. Why Rivium closing lines + short Tejal profile + link to About
+4. What Rivium Brings + Four Integrated Service Pillars (moved down)
+5. Discuss Your Project / Book Intro Call (unchanged)
+6. Footer (unchanged)
+
+Removed: Hero ("Guided by clarity…" + ripples image), "Where Execution Risk Escalates", Why Rivium checklist (5 ticks)
+
+## Todo
+- [x] Back up affected files
+- [x] index.html: delete the hero section
+- [x] index.html: add the carousel section at the top: 6 slides in Selected Work order (Featured €40–45M CAPEX → pilot to full-scale → European market entry → delivery & cost structure → €10–35M projects → €10–600M treatment assets), each with title, service tags and "Read more" → `projects.html#case-6`, `#case-1` … `#case-5`
+- [x] All 6 slides use the featured card look (ripples image, blue overlay, white text), so they are the same size and the page doesn't jump
+- [x] Small dots under the carousel to show position (clickable)
+- [x] Hover on a slide: image zooms slightly, "Read more" arrow slides right, and the case's Outcome (from Selected Work, first sentence) slides up under the title. On phones/tablets (no hover) the outcome is always shown
+- [x] script.js: ~15 lines to show the next slide every 3 seconds, loop back to the first, pause while the mouse is over it
+- [x] styles.css: a few lines for the slide fade
+- [x] index.html: delete "Where Execution Risk Escalates"
+- [x] index.html: replace Why Rivium with: the two closing lines ("Few advisory firms…" / "Rivium operates where projects succeed or fail — in execution."), then Tejal's photo, name, "Founder & Principal", the first two sentences of the About bio, and "Read Tejal's full profile →" (about.html)
+- [x] index.html: move "What Rivium Brings" + "Four Integrated Service Pillars" below the profile
+- [x] styles.css: add `scroll-margin-top` to the case sections so "Read more" doesn't land with the heading hidden under the fixed header
+- [ ] Check in browser (pending: local server and file:// were blocked in this session): desktop + mobile, carousel timing, every "Read more" link
+
+## Open points (defaults above, tell me if you want otherwise)
+- Why Rivium checklist: removed (overlaps with "25+ years" and Tejal's profile)
+- "What Rivium Brings" intro: moves down with the service pillars as their intro
+- "Discuss Your Project" closing band: kept as the contact ending
+
+## Review
+- index.html: hero and "Where Execution Risk Escalates" removed. New order: case study carousel → 25+ years → Why Rivium lines + Tejal profile → What Rivium Brings → Four Service Pillars → Discuss Your Project → footer.
+- Carousel: 6 slides in Selected Work order, all in the featured card style, each "Read more" → projects.html#case-N. Slides are stacked in one grid cell so the height never jumps.
+- Hover: image zoom, arrow nudge, and the Outcome line slides up. On touch devices the outcome is always shown.
+- Outcomes are word-for-word from Selected Work. Case 1 uses its first sentence; case 3 uses its second sentence (the one with the ~25% figure), as shown in the table we agreed.
+- Why Rivium: 5-tick checklist removed; the two closing lines kept above a white profile card (photo, name, title, first two About sentences, "Read Tejal's full profile" → about.html).
+- script.js: ~40 lines for the carousel (3s timer, loop, clickable dots, pause on hover or keyboard focus).
+- styles.css: carousel fade, dots, hover outcome, and scroll-margin on case sections so "Read more" lands below the fixed header (also helps the Selected Work page's own card links).
+- Checks done: script.js syntax OK; div/section/link tags balanced. Browser check still to do.
+- Not committed.
+
+---
+
 # English Only — Remove Language Options
 
 ## Plan

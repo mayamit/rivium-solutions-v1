@@ -48,4 +48,46 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
   });
+  // Homepage case study carousel: next slide every 3s, pauses on hover/focus
+  const carousel = document.getElementById('case-carousel');
+  const dotsBox = document.getElementById('case-dots');
+  if (carousel && dotsBox) {
+    const slides = carousel.querySelectorAll('.case-slide');
+    let current = 0;
+    let paused = false;
+    let timer;
+
+    const dots = Array.from(slides).map((slide, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'case-dot';
+      dot.setAttribute('aria-label', 'Show case study ' + (i + 1));
+      dot.addEventListener('click', () => { show(i); start(); });
+      dotsBox.appendChild(dot);
+      return dot;
+    });
+
+    function show(i) {
+      slides[current].classList.remove('is-active');
+      dots[current].classList.remove('is-active');
+      current = i;
+      slides[current].classList.add('is-active');
+      dots[current].classList.add('is-active');
+    }
+
+    function start() {
+      clearInterval(timer);
+      timer = setInterval(() => {
+        if (!paused) show((current + 1) % slides.length);
+      }, 3000);
+    }
+
+    carousel.addEventListener('mouseenter', () => { paused = true; });
+    carousel.addEventListener('mouseleave', () => { paused = false; });
+    carousel.addEventListener('focusin', () => { paused = true; });
+    carousel.addEventListener('focusout', () => { paused = false; });
+
+    show(0);
+    start();
+  }
 });
